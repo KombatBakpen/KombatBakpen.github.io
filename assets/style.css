@@ -87,3 +87,11 @@ nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
 .skills dd { margin: 0; }
 .more { font-family: 'Inter', system-ui, sans-serif; font-size: .88rem; }
 @media (max-width: 520px) { .entry { grid-template-columns: 1fr; } .entry .when { grid-row: auto; grid-column: 1; padding: 0; } .skills { grid-template-columns: 1fr; gap: 0 0; } .skills dd { margin-bottom: .6rem; } }
+
+/* plain publication list */
+.pub { margin: 1.4rem 0; }
+.pub .title { display: block; color: var(--text); font-weight: 600; }
+.pub .title:hover { color: var(--accent); }
+.pub .authors { color: var(--muted); font-size: .97rem; }
+.pub .me { color: var(--text); font-weight: 700; }
+.pub .venue { color: var(--muted); font-size: .95rem; font-style: italic; }
