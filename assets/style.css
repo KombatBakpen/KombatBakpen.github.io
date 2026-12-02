@@ -1,12 +1,12 @@
 /* Bakpen Kombat: one-page academic site. Narrow serif column, warm paper colors, light/dark. */
 :root {
   --bg: #fbf9f5; --card: #f4f0e8; --text: #1f2328; --muted: #5e6670; --rule: #e3ddd2;
-  --link: #9b1b30; --accent: #9b1b30; --chip: #ece6da;
+  --link: #1f3a5f; --accent: #1f3a5f; --chip: #ece6da;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --bg: #12151a; --card: #1a1f26; --text: #d6dde4; --muted: #939ca6; --rule: #2a313a; --link: #ff8a9a; --accent: #ff8a9a; --chip: #232a33; }
+  :root:not([data-theme="light"]) { --bg: #12151a; --card: #1a1f26; --text: #d6dde4; --muted: #939ca6; --rule: #2a313a; --link: #9dbde6; --accent: #9dbde6; --chip: #232a33; }
 }
-:root[data-theme="dark"] { --bg: #12151a; --card: #1a1f26; --text: #d6dde4; --muted: #939ca6; --rule: #2a313a; --link: #ff8a9a; --accent: #ff8a9a; --chip: #232a33; }
+:root[data-theme="dark"] { --bg: #12151a; --card: #1a1f26; --text: #d6dde4; --muted: #939ca6; --rule: #2a313a; --link: #9dbde6; --accent: #9dbde6; --chip: #232a33; }
 
 * { box-sizing: border-box; }
 html { background: var(--bg); scroll-behavior: smooth; overflow-y: scroll; scrollbar-gutter: stable; }   /* same width on every page */
@@ -100,3 +100,10 @@ nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
 .bib pre { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: .7rem .9rem; font-size: .78rem; line-height: 1.5; overflow-x: auto; white-space: pre; }
 
 .wrap > main { padding-bottom: 5.5rem; }   /* room for the fixed footer */
+
+/* navy accent */
+nav.top .name { color: var(--accent); }
+nav.top ul a[aria-current="page"] { color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 2px; }
+h2 { color: var(--accent); }
+.news .date, .entry .when { color: var(--accent); }
+.pub .title:hover { color: var(--accent); }
