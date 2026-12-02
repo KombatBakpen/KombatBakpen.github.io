@@ -63,8 +63,8 @@ footer { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); wid
 footer .icons { display: flex; gap: 1rem; align-items: center; }
 footer svg { width: 18px; height: 18px; fill: var(--muted); vertical-align: middle; }
 footer a:hover svg { fill: var(--accent); }
-@media (max-width: 520px) { .photo { object-fit: cover; background: var(--card); padding: 0; border: 1px solid var(--rule); }
-.hero h1 { font-size: 1.6rem; } .news li { grid-template-columns: 1fr; gap: 0; } }
+.photo { object-fit: cover; background: var(--card); padding: 0; border: 1px solid var(--rule); }
+@media (max-width: 520px) { .hero h1 { font-size: 1.6rem; } .news li { grid-template-columns: 1fr; gap: 0; } }
 
 /* multi-page additions */
 nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
