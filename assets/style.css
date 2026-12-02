@@ -1,0 +1,58 @@
+/* Personal site: one narrow serif column, warm paper colors, light/dark theme. */
+:root {
+  --bg: #fefcfa; --nav: #fcfcf3; --text: #24292e; --muted: #586069; --accent: #8f867a; --link: #1f5f8b; --rule: #e4e0d8;
+  --brand: #c8102e;           /* institution color (UMC Utrecht red) */
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0f1218; --nav: #161c22; --text: #c8d1d9; --muted: #8c8b8b; --accent: #b0a594; --link: #8cb8d8; --rule: #2a3038; --brand: #ff6b7d; }
+}
+:root[data-theme="dark"] { --bg: #0f1218; --nav: #161c22; --text: #c8d1d9; --muted: #8c8b8b; --accent: #b0a594; --link: #8cb8d8; --rule: #2a3038; --brand: #ff6b7d; }
+
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
+  font-size: 1.05rem; line-height: 1.6; transition: background-color .3s, color .3s;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 16px; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* nav */
+nav.top { padding: 1.4rem 0 .6rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+nav.top .name { color: var(--text); font-size: 1.15rem; }
+nav.top ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.1rem; align-items: center; font-size: .95rem; }
+nav.top ul a { color: var(--muted); }
+nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
+.theme { background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--muted); cursor: pointer; padding: 2px 7px; font-size: .9rem; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: .4rem 0 1.6rem; }
+
+/* intro */
+.intro { display: flex; gap: 1.6rem; align-items: center; flex-wrap: wrap; margin-bottom: 1rem; }
+.photo { width: 7rem; height: 7rem; border-radius: 10%; object-fit: cover; background: var(--nav); border: 1px solid var(--rule);
+         display: grid; place-items: center; color: var(--muted); font-size: 1.6rem; }
+.intro h1 { font-size: 1.6rem; font-weight: 600; margin: 0 0 .2rem; }
+.intro .role { color: var(--muted); margin: 0; }
+.brand { color: var(--brand); }
+h2 { font-size: 1.15rem; font-weight: 600; margin: 2.2rem 0 .6rem; }
+.muted { color: var(--muted); }
+
+/* news + publications */
+.news { list-style: none; padding: 0; margin: 0; }
+.news li { display: grid; grid-template-columns: 6.5rem 1fr; gap: .6rem; padding: .25rem 0; }
+.news .date { color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; }
+.pub { margin: 0 0 1.3rem; }
+.pub .title { font-weight: 600; }
+.pub .authors, .pub .venue { font-size: .95rem; }
+.pub .me { font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.pub .venue { color: var(--muted); font-style: italic; }
+.links a { display: inline-block; font-size: .8rem; border: 1px solid var(--rule); border-radius: 5px; padding: 0 .45rem; margin: .25rem .3rem 0 0; color: var(--muted); }
+.links a:hover { border-color: var(--accent); color: var(--text); text-decoration: none; }
+
+/* footer */
+footer { margin: 4rem 0 2rem; color: var(--muted); font-size: .85rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .8rem; }
+footer .icons { display: flex; gap: .9rem; }
+footer svg { width: 18px; height: 18px; fill: var(--muted); }
+footer a:hover svg { fill: var(--text); }
+@media (max-width: 480px) { .news li { grid-template-columns: 1fr; gap: 0; } }
