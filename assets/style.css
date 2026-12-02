@@ -102,3 +102,7 @@ body { min-height: 100vh; }
 .wrap { min-height: 100vh; display: flex; flex-direction: column; }
 .wrap > main { flex: 1 0 auto; }
 footer { margin-top: 3rem; }
+/* footer fixed at the same place on every page: the bottom of the window */
+footer { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: min(700px, 100%); margin: 0;
+         padding: .8rem 16px 1rem; background: var(--bg); z-index: 10; }
+.wrap > main { padding-bottom: 5rem; }
