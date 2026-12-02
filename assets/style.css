@@ -9,7 +9,7 @@
 :root[data-theme="dark"] { --bg: #12151a; --card: #1a1f26; --text: #d6dde4; --muted: #939ca6; --rule: #2a313a; --link: #ff8a9a; --accent: #ff8a9a; --chip: #232a33; }
 
 * { box-sizing: border-box; }
-html { background: var(--bg); scroll-behavior: smooth; }
+html { background: var(--bg); scroll-behavior: smooth; overflow-y: scroll; scrollbar-gutter: stable; }   /* same width on every page */
 body { margin: 0; background: var(--bg); color: var(--text); font-family: 'Source Serif 4', Charter, Georgia, serif;
        font-size: 1.08rem; line-height: 1.65; transition: background-color .3s, color .3s; }
 .wrap { max-width: 700px; margin: 0 auto; padding: 0 16px; }
@@ -57,7 +57,8 @@ h2 { font-family: 'Inter', system-ui, sans-serif; font-size: .78rem; font-weight
 .news li:last-child { border-bottom: 0; }
 .news .date { font-family: 'Inter', system-ui, sans-serif; font-size: .82rem; color: var(--muted); padding-top: .2rem; }
 
-footer { margin: 4.5rem 0 2.2rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); display: flex; justify-content: space-between;
+footer { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: min(700px, 100%); z-index: 10;
+         padding: .8rem 16px 1rem; background: var(--bg); border-top: 1px solid var(--rule); display: flex; justify-content: space-between;
          align-items: center; flex-wrap: wrap; gap: .8rem; font-family: 'Inter', system-ui, sans-serif; font-size: .82rem; color: var(--muted); }
 footer .icons { display: flex; gap: 1rem; align-items: center; }
 footer svg { width: 18px; height: 18px; fill: var(--muted); vertical-align: middle; }
@@ -97,12 +98,5 @@ nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
 .pub .venue { color: var(--muted); font-size: .95rem; font-style: italic; }
 .bib summary { cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-size: .8rem; color: var(--muted); margin-top: .3rem; }
 .bib pre { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: .7rem .9rem; font-size: .78rem; line-height: 1.5; overflow-x: auto; white-space: pre; }
-/* keep the footer at the bottom of the window on short pages */
-body { min-height: 100vh; }
-.wrap { min-height: 100vh; display: flex; flex-direction: column; }
-.wrap > main { flex: 1 0 auto; }
-footer { margin-top: 3rem; }
-/* footer fixed at the same place on every page: the bottom of the window */
-footer { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: min(700px, 100%); margin: 0;
-         padding: .8rem 16px 1rem; background: var(--bg); z-index: 10; }
-.wrap > main { padding-bottom: 5rem; }
+
+.wrap > main { padding-bottom: 5.5rem; }   /* room for the fixed footer */
