@@ -1,7 +1,7 @@
 /* Bakpen Kombat: one-page academic site. Narrow serif column, warm paper colors, light/dark. */
 :root {
   --bg: #fbf9f5; --card: #f4f0e8; --text: #1f2328; --muted: #5e6670; --rule: #e3ddd2;
-  --link: #1f3a5f; --accent: #1f3a5f; --chip: #ece6da;
+  --link: #1d4e89; --accent: #1d4e89; --chip: #ece6da;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --bg: #12151a; --card: #1a1f26; --text: #d6dde4; --muted: #939ca6; --rule: #2a313a; --link: #9dbde6; --accent: #9dbde6; --chip: #232a33; }
@@ -107,3 +107,5 @@ nav.top ul a[aria-current="page"] { color: var(--accent); border-bottom: 2px sol
 h2 { color: var(--accent); }
 .news .date, .entry .when { color: var(--accent); }
 .pub .title:hover { color: var(--accent); }
+nav.top .name b { color: var(--accent); }
+hr { border-top: 2px solid var(--accent); opacity: .85; }
