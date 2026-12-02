@@ -30,6 +30,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0 0 2.4rem; }
 .hero { display: flex; gap: 1.8rem; align-items: center; flex-wrap: wrap; }
 .mono { width: 6.5rem; height: 6.5rem; border-radius: 18%; display: grid; place-items: center; flex: none;
         background: var(--accent); color: var(--bg); font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 2rem; letter-spacing: .04em; }
+.photo { object-fit: cover; background: var(--card); padding: 0; border: 1px solid var(--rule); }
 .hero h1 { font-size: 2rem; font-weight: 600; margin: 0; line-height: 1.2; }
 .hero .role { margin: .35rem 0 0; color: var(--muted); }
 .hero .role b { color: var(--text); font-weight: 600; }
@@ -61,4 +62,5 @@ footer { margin: 4.5rem 0 2.2rem; padding-top: 1.2rem; border-top: 1px solid var
 footer .icons { display: flex; gap: 1rem; align-items: center; }
 footer svg { width: 18px; height: 18px; fill: var(--muted); vertical-align: middle; }
 footer a:hover svg { fill: var(--accent); }
-@media (max-width: 520px) { .hero h1 { font-size: 1.6rem; } .news li { grid-template-columns: 1fr; gap: 0; } }
+@media (max-width: 520px) { .photo { object-fit: cover; background: var(--card); padding: 0; border: 1px solid var(--rule); }
+.hero h1 { font-size: 1.6rem; } .news li { grid-template-columns: 1fr; gap: 0; } }
