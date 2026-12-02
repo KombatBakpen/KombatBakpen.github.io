@@ -97,3 +97,8 @@ nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
 .pub .venue { color: var(--muted); font-size: .95rem; font-style: italic; }
 .bib summary { cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-size: .8rem; color: var(--muted); margin-top: .3rem; }
 .bib pre { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: .7rem .9rem; font-size: .78rem; line-height: 1.5; overflow-x: auto; white-space: pre; }
+/* keep the footer at the bottom of the window on short pages */
+body { min-height: 100vh; }
+.wrap { min-height: 100vh; display: flex; flex-direction: column; }
+.wrap > main { flex: 1 0 auto; }
+footer { margin-top: 3rem; }
