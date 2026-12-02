@@ -64,3 +64,26 @@ footer svg { width: 18px; height: 18px; fill: var(--muted); vertical-align: midd
 footer a:hover svg { fill: var(--accent); }
 @media (max-width: 520px) { .photo { object-fit: cover; background: var(--card); padding: 0; border: 1px solid var(--rule); }
 .hero h1 { font-size: 1.6rem; } .news li { grid-template-columns: 1fr; gap: 0; } }
+
+/* multi-page additions */
+nav.top ul a[aria-current="page"] { color: var(--text); font-weight: 600; }
+.page-title { font-size: 1.7rem; font-weight: 600; margin: 0 0 .4rem; }
+.page-sub { color: var(--muted); margin: 0 0 2rem; }
+.entry { display: grid; grid-template-columns: 1fr auto; gap: .1rem 1rem; padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+.entry:last-child { border-bottom: 0; }
+.entry .what { font-weight: 600; }
+.entry .where { color: var(--muted); font-size: .97rem; grid-column: 1; }
+.entry .when { font-family: 'Inter', system-ui, sans-serif; font-size: .8rem; color: var(--muted); white-space: nowrap; grid-row: 1; grid-column: 2; padding-top: .25rem; }
+.entry ul { grid-column: 1 / -1; margin: .35rem 0 0; padding-left: 1.1rem; font-size: .97rem; }
+.entry .sub { grid-column: 1 / -1; margin: .4rem 0 0 .9rem; padding-left: .8rem; border-left: 2px solid var(--rule); font-size: .95rem; }
+.entry .sub div { margin: .15rem 0; }
+.entry .sub span { color: var(--muted); font-family: 'Inter', system-ui, sans-serif; font-size: .78rem; margin-left: .4rem; }
+.theme-card { padding: 1rem 0 1.2rem; border-bottom: 1px solid var(--rule); }
+.theme-card:last-child { border-bottom: 0; }
+.theme-card h3 { font-size: 1.12rem; font-weight: 600; margin: 0 0 .3rem; }
+.theme-card p { margin: .2rem 0 0; }
+.skills { display: grid; grid-template-columns: 11rem 1fr; gap: .35rem 1rem; font-size: .97rem; }
+.skills dt { font-family: 'Inter', system-ui, sans-serif; font-size: .82rem; color: var(--muted); padding-top: .15rem; }
+.skills dd { margin: 0; }
+.more { font-family: 'Inter', system-ui, sans-serif; font-size: .88rem; }
+@media (max-width: 520px) { .entry { grid-template-columns: 1fr; } .entry .when { grid-row: auto; grid-column: 1; padding: 0; } .skills { grid-template-columns: 1fr; gap: 0 0; } .skills dd { margin-bottom: .6rem; } }
